@@ -1,6 +1,8 @@
 Antes de nada, aportaré algo de contexto:
      Este proyecto lo realizamos a medias mi colaboradora Lucía y yo durante el primer año de Desarrollo De Aplicaciones Multiplataforma durante 2020.
-     El siguiente documento es el mismo que aportamos junto al proyecto a la hora de su entrega. 
+     El siguiente documento es el mismo que aportamos junto al proyecto a la hora de su entrega.
+
+También realizamos un video de presentación del proyecto, el cual compartiré: [AJEDREZ EN JAVA, POR JESÚS Y LUCÍA](https://youtu.be/Ql6ZH6jULTs) 
 
 
 Contenido
